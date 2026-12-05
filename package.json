@@ -1,9 +1,0 @@
-{
-  "name": "arc-ssrf-test",
-  "version": "1.0.0",
-  "private": true,
-  "scripts": {
-    "postinstall": "node scripts/setup.js",
-    "dev": "node scripts/setup.js && echo dev"
-  }
-}
